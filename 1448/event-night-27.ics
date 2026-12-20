@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:night-27@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270305T170000
+DTEND:20270305T173000
+SUMMARY:Tonight is night 27: seek Laylat al-Qadr
+DESCRIPTION:The 27th night of Ramadan begins at sunset on Friday\, 5 March 
+ 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma innak
+ a 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting where 
+ you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 27: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

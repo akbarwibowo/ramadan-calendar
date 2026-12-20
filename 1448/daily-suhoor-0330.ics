@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:daily-suhoor-0330@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270208T033000
+DTEND:20270208T035000
+RRULE:FREQ=DAILY;COUNT=30
+SUMMARY:Suhoor time
+DESCRIPTION:Time to wake for suhoor and make your intention to fast. Repeat
+ s daily for 30 days from Monday 8 February 2027. If Ramadan ends after 29 
+ days\, delete the last one. To change the time\, open the event and edit i
+ t.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Suhoor time
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

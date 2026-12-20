@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eid-al-fitr@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Eid al-Fitr 1448 (1 Shawwal)
+DESCRIPTION:Eid Mubarak! Expected on Tuesday 9 March 2027\, or Wednesday 10
+  March if Ramadan has 30 days. Check the announcement for your country and
+  move this event if needed.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eid al-Fitr 1448 (1 Shawwal)
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

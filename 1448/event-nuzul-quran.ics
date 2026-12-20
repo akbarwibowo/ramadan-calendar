@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nuzul-quran@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+TRANSP:TRANSPARENT
+SUMMARY:Nuzul al-Quran (17 Ramadan)
+DESCRIPTION:17 Ramadan\, when many remember the first revelation of the Qur
+ an. In some places it is marked on the night before\, the evening of Tuesd
+ ay 23 February. Expected date. Moon sighting where you live can move it by
+  a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuzul al-Quran (17 Ramadan)
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isra-miraj@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Isra' and Mi'raj (27 Rajab 1448)
+DESCRIPTION:The Night Journey is remembered on 27 Rajab. Many mark it on th
+ e night before\, the evening of Monday 4 January 2027. Expected date. Moon
+  sighting where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isra' and Mi'raj (27 Rajab 1448)
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

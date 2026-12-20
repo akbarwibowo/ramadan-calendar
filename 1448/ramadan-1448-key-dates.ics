@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramadan 1448
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:isra-miraj@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Isra' and Mi'raj (27 Rajab 1448)
+DESCRIPTION:The Night Journey is remembered on 27 Rajab. Many mark it on th
+ e night before\, the evening of Monday 4 January 2027. Expected date. Moon
+  sighting where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Isra' and Mi'raj (27 Rajab 1448)
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-eve@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270207T193000
+DTEND:20270207T203000
+SUMMARY:Ramadan begins tonight: first taraweeh
+DESCRIPTION:If the new moon is sighted\, Ramadan 1448 begins tomorrow\, Mon
+ day 8 February 2027\, and taraweeh starts tonight. Check the announcement 
+ for your country. Change the time to your taraweeh time.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ramadan begins tonight: first taraweeh
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-1@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:1 Ramadan 1448: first fast
+DESCRIPTION:The first fast of Ramadan 1448. Day 1 and Juz 1 in your planner
+ . Expected date. Moon sighting where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 Ramadan 1448: first fast
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nuzul-quran@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+TRANSP:TRANSPARENT
+SUMMARY:Nuzul al-Quran (17 Ramadan)
+DESCRIPTION:17 Ramadan\, when many remember the first revelation of the Qur
+ an. In some places it is marked on the night before\, the evening of Tuesd
+ ay 23 February. Expected date. Moon sighting where you live can move it by
+  a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuzul al-Quran (17 Ramadan)
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:night-21@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270227T170000
+DTEND:20270227T173000
+SUMMARY:Tonight is night 21: seek Laylat al-Qadr
+DESCRIPTION:The 21st night of Ramadan begins at sunset on Saturday\, 27 Feb
+ ruary 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma
+  innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting 
+ where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 21: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:night-23@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270301T170000
+DTEND:20270301T173000
+SUMMARY:Tonight is night 23: seek Laylat al-Qadr
+DESCRIPTION:The 23rd night of Ramadan begins at sunset on Monday\, 1 March 
+ 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma innak
+ a 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting where 
+ you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 23: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:night-25@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270303T170000
+DTEND:20270303T173000
+SUMMARY:Tonight is night 25: seek Laylat al-Qadr
+DESCRIPTION:The 25th night of Ramadan begins at sunset on Wednesday\, 3 Mar
+ ch 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma in
+ naka 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting whe
+ re you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 25: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:night-27@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270305T170000
+DTEND:20270305T173000
+SUMMARY:Tonight is night 27: seek Laylat al-Qadr
+DESCRIPTION:The 27th night of Ramadan begins at sunset on Friday\, 5 March 
+ 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma innak
+ a 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting where 
+ you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 27: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zakat-fitr@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:Pay zakat al-Fitr before Eid prayer
+DESCRIPTION:Zakat al-Fitr is due before the Eid prayer. Pay it in the last 
+ days of Ramadan so it reaches people in time. Expected date. Moon sighting
+  where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pay zakat al-Fitr before Eid prayer
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:night-29@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270307T170000
+DTEND:20270307T173000
+SUMMARY:Tonight is night 29: seek Laylat al-Qadr
+DESCRIPTION:The 29th night of Ramadan begins at sunset on Sunday\, 7 March 
+ 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma innak
+ a 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting where 
+ you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 29: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Eid al-Fitr 1448 (1 Shawwal)
+DESCRIPTION:Eid Mubarak! Expected on Tuesday 9 March 2027\, or Wednesday 10
+  March if Ramadan has 30 days. Check the announcement for your country and
+  move this event if needed.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eid al-Fitr 1448 (1 Shawwal)
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

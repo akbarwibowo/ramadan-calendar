@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:night-21@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270227T170000
+DTEND:20270227T173000
+SUMMARY:Tonight is night 21: seek Laylat al-Qadr
+DESCRIPTION:The 21st night of Ramadan begins at sunset on Saturday\, 27 Feb
+ ruary 2027. Plan qiyam\, Quran\, your dua list and sadaqah. Dua: Allahumma
+  innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni. Expected date. Moon sighting 
+ where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight is night 21: seek Laylat al-Qadr
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

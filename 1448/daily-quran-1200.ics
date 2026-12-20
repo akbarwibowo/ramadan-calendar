@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:daily-quran-1200@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270208T120000
+DTEND:20270208T123000
+RRULE:FREQ=DAILY;COUNT=30
+SUMMARY:Quran journal: today's juz
+DESCRIPTION:Read today's juz and fill in today's page in your Ramadan Plann
+ er & Quran Journal. Repeats daily for 30 days from Monday 8 February 2027.
+  If Ramadan ends after 29 days\, delete the last one. To change the time\,
+  open the event and edit it.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quran journal: today's juz
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

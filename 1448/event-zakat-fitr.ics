@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zakat-fitr@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:Pay zakat al-Fitr before Eid prayer
+DESCRIPTION:Zakat al-Fitr is due before the Eid prayer. Pay it in the last 
+ days of Ramadan so it reaches people in time. Expected date. Moon sighting
+  where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pay zakat al-Fitr before Eid prayer
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

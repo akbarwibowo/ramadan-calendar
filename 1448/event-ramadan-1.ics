@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ramadan-1@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:1 Ramadan 1448: first fast
+DESCRIPTION:The first fast of Ramadan 1448. Day 1 and Juz 1 in your planner
+ . Expected date. Moon sighting where you live can move it by a day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 Ramadan 1448: first fast
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramadan Planner and Quran Journal//Ramadan 1448//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:daily-evening-2030@ramadan-calendar-1448
+DTSTAMP:20261218T000000Z
+DTSTART:20270208T203000
+DTEND:20270208T204500
+RRULE:FREQ=DAILY;COUNT=30
+SUMMARY:Evening check-in
+DESCRIPTION:Taraweeh\, evening dhikr and the end-of-day box on today's plan
+ ner page. Repeats daily for 30 days from Monday 8 February 2027. If Ramada
+ n ends after 29 days\, delete the last one. To change the time\, open the 
+ event and edit it.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Evening check-in
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
